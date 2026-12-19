@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.firasmtn.twa",
+        "sha256_cert_fingerprints": ["BD:44:B4:A6:D3:78:46:40:BA:53:CD:38:21:AF:FE:85:17:E2:8B:27:7F:43:2F:99:6D:21:40:87:84:55:67:E3"]
+      }
+    }]
