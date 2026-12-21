@@ -1,0 +1,9 @@
+{
+  "appId": "sy.damascus.bme.anatomy",
+  "appName": "أطلس التشريح والفيزيولوجيا",
+  "webDir": "www",
+  "server": {
+    "url": "https://firasmn.github.io/",
+    "cleartext": false
+  }
+}
